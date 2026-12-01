@@ -91,7 +91,7 @@ public class InfoPersonajesJFrame extends JFrame {
 		JLabel lbl_nombre = new JLabel("");
 		lbl_nombre.setForeground(new Color(255, 255, 255));
 		lbl_nombre.setFont(new Font("Tahoma", Font.BOLD, 18));
-		lbl_nombre.setBounds(204, 85, 112, 50);
+		lbl_nombre.setBounds(204, 85, 157, 50);
 		contentPane.add(lbl_nombre);
 		
 		JLabel lblNewLabel_2 = new JLabel("EDAD:");
@@ -178,10 +178,22 @@ public class InfoPersonajesJFrame extends JFrame {
 		lbl_descripcion.setBounds(95, 383, 496, 104);
 		contentPane.add(lbl_descripcion);
 		
-		JLabel lblNewLabel_6 = new JLabel("");
-		lblNewLabel_6.setIcon(new ImageIcon(InfoPersonajesJFrame.class.getResource("/Imagenes/FONDO.png")));
-		lblNewLabel_6.setBounds(0, 0, 1022, 548);
+		JLabel lblNewLabel_6 = new JLabel("NACIONALIDAD:");
+		lblNewLabel_6.setForeground(new Color(255, 165, 0));
+		lblNewLabel_6.setFont(new Font("Tahoma", Font.BOLD, 18));
+		lblNewLabel_6.setBounds(371, 85, 157, 50);
 		contentPane.add(lblNewLabel_6);
+		
+		JLabel lblNewLabel_7 = new JLabel("");
+		lblNewLabel_7.setForeground(new Color(255, 255, 255));
+		lblNewLabel_7.setFont(new Font("Tahoma", Font.BOLD, 18));
+		lblNewLabel_7.setBounds(538, 85, 162, 50);
+		contentPane.add(lblNewLabel_7);
+		
+		JLabel lblNewLabel_8 = new JLabel("");
+		lblNewLabel_8.setIcon(new ImageIcon(InfoPersonajesJFrame.class.getResource("/Imagenes/FONDO.png")));
+		lblNewLabel_8.setBounds(0, 0, 1022, 548);
+		contentPane.add(lblNewLabel_8);
 		
 		setResizable(false);
 
