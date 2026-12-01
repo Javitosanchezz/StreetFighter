@@ -1,11 +1,13 @@
 package PantallaInicio;
 
+import java.util.*;
 import java.awt.EventQueue;
 
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
+import Clases.Personaje;
 import InfoPersonajes.InfoPersonajesJFrame;
 import InformacionyAyuda.InformacionyAyudaJFrame;
 
@@ -15,12 +17,14 @@ import java.awt.Font;
 import javax.swing.JLabel;
 import javax.swing.ImageIcon;
 import java.awt.event.ActionListener;
+import java.nio.file.Path;
 import java.awt.event.ActionEvent;
 
 public class PantallaInicioJFrame extends JFrame {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
+	ArrayList<Personaje> personajes = new ArrayList<Personaje>();
 
 	/**
 	 * Launch the application.
@@ -31,6 +35,8 @@ public class PantallaInicioJFrame extends JFrame {
 				try {
 					PantallaInicioJFrame frame = new PantallaInicioJFrame();
 					frame.setVisible(true);
+					
+					cargarpersonajes();
 					
 				} catch (Exception e) {
 					e.printStackTrace();
@@ -98,5 +104,15 @@ public class PantallaInicioJFrame extends JFrame {
 		
 		setResizable(false);
 
+	}
+	
+	public static void cargarpersonajes() {
+		
+		Path path = Path.of("datos", "personajes.txt");
+		
+		
+		
+		
+		
 	}
 }
