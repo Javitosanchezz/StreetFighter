@@ -97,7 +97,8 @@ public class InformacionyAyudaJFrame extends JFrame {
 		lbl_info.setBounds(-61, 10, 1098, 478);
 		contentPane.add(lbl_info);
 		
-		JButton btn_atras = new JButton("ATRÁS");
+		JButton btn_atras = new JButton("");
+		btn_atras.setIcon(new ImageIcon(InformacionyAyudaJFrame.class.getResource("/Imagenes/ATRAS_AYUDA.png")));
 		btn_atras.setFont(new Font("Tahoma", Font.BOLD, 11));
 		btn_atras.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
@@ -112,7 +113,7 @@ public class InformacionyAyudaJFrame extends JFrame {
 		contentPane.add(btn_atras);
 		
 		JLabel lblNewLabel = new JLabel("");
-		lblNewLabel.setIcon(new ImageIcon(InformacionyAyudaJFrame.class.getResource("/Imagenes/Fondo_Oscuro_1022x548.png")));
+		lblNewLabel.setIcon(new ImageIcon(InformacionyAyudaJFrame.class.getResource("/Imagenes/FONDO.png")));
 		lblNewLabel.setBounds(0, 0, 1022, 548);
 		contentPane.add(lblNewLabel);
 		

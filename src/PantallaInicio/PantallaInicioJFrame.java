@@ -6,6 +6,7 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
+import InfoPersonajes.InfoPersonajesJFrame;
 import InformacionyAyuda.InformacionyAyudaJFrame;
 
 import java.awt.FlowLayout;
@@ -49,22 +50,35 @@ public class PantallaInicioJFrame extends JFrame {
 		setContentPane(contentPane);
 		contentPane.setLayout(null);
 		
-		JButton btn_historia = new JButton("MODO HISTORIA");
+		JButton btn_historia = new JButton("");
+		btn_historia.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/HISTORIA.png")));
 		btn_historia.setFont(new Font("Tahoma", Font.BOLD, 18));
 		btn_historia.setBounds(62, 206, 298, 70);
 		contentPane.add(btn_historia);
 		
-		JButton btn_enfrentamiento = new JButton("ENFRENTAMIENTO");
+		JButton btn_enfrentamiento = new JButton("");
+		btn_enfrentamiento.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/ENFRENTAMIENTO.png")));
 		btn_enfrentamiento.setFont(new Font("Tahoma", Font.BOLD, 18));
 		btn_enfrentamiento.setBounds(62, 286, 298, 70);
 		contentPane.add(btn_enfrentamiento);
 		
-		JButton btn_descripcion = new JButton("Descripcion de Personajes");
+		JButton btn_descripcion = new JButton("");
+		btn_descripcion.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				InfoPersonajesJFrame personajes = new InfoPersonajesJFrame();
+				
+				dispose();
+				personajes.setVisible(true);
+			}
+		});
+		btn_descripcion.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/PERSONAJES.png")));
 		btn_descripcion.setFont(new Font("Tahoma", Font.BOLD, 16));
 		btn_descripcion.setBounds(62, 366, 298, 70);
 		contentPane.add(btn_descripcion);
 		
-		JButton btn_informacion = new JButton("Informacion o Ayuda");
+		JButton btn_informacion = new JButton("");
+		btn_informacion.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/AYUDA.png")));
 		btn_informacion.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				
@@ -78,7 +92,7 @@ public class PantallaInicioJFrame extends JFrame {
 		contentPane.add(btn_informacion);
 		
 		JLabel lblNewLabel = new JLabel("");
-		lblNewLabel.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/Ryu_y_M_Bison_1022x548.png")));
+		lblNewLabel.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/PantallaInicio.png")));
 		lblNewLabel.setBounds(0, 0, 1022, 548);
 		contentPane.add(lblNewLabel);
 		
