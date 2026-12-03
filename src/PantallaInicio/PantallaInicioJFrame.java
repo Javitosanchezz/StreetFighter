@@ -8,8 +8,11 @@ import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
 import Clases.Personaje;
+import Enfrentamiento.EnfrentamientoJFrame;
 import InfoPersonajes.InfoPersonajesJFrame;
 import InformacionyAyuda.InformacionyAyudaJFrame;
+import ModoHistoria.ElegirPersonajeJFrame;
+import ModoHistoria.ModoHistoriaJFrame;
 
 import java.awt.FlowLayout;
 import javax.swing.JButton;
@@ -57,12 +60,30 @@ public class PantallaInicioJFrame extends JFrame {
 		contentPane.setLayout(null);
 		
 		JButton btn_historia = new JButton("");
+		btn_historia.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				ElegirPersonajeJFrame elegir = new ElegirPersonajeJFrame();
+				
+				dispose();
+				elegir.setVisible(true);
+			}
+		});
 		btn_historia.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/HISTORIA.png")));
 		btn_historia.setFont(new Font("Tahoma", Font.BOLD, 18));
 		btn_historia.setBounds(62, 206, 298, 70);
 		contentPane.add(btn_historia);
 		
 		JButton btn_enfrentamiento = new JButton("");
+		btn_enfrentamiento.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				EnfrentamientoJFrame enfrentamiento = new EnfrentamientoJFrame();
+				
+				dispose();
+				enfrentamiento.setVisible(true);
+			}
+		});
 		btn_enfrentamiento.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/ENFRENTAMIENTO.png")));
 		btn_enfrentamiento.setFont(new Font("Tahoma", Font.BOLD, 18));
 		btn_enfrentamiento.setBounds(62, 286, 298, 70);

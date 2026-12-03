@@ -70,6 +70,7 @@ public class InfoPersonajesJFrame extends JFrame {
 		contentPane.add(btn_atras);
 		
 		JLabel lbl_foto = new JLabel("");
+		lbl_foto.setIcon(new ImageIcon(InfoPersonajesJFrame.class.getResource("/Imagenes/BLANKA.png")));
 		lbl_foto.setBounds(754, 47, 241, 265);
 		contentPane.add(lbl_foto);
 		
@@ -78,6 +79,7 @@ public class InfoPersonajesJFrame extends JFrame {
 		contentPane.add(cmb_personajes);
 		
 		JButton btn_personajes = new JButton("");
+		btn_personajes.setIcon(new ImageIcon(InfoPersonajesJFrame.class.getResource("/Imagenes/MOSTRAR.png")));
 		btn_personajes.setBounds(311, 47, 112, 28);
 		contentPane.add(btn_personajes);
 		
