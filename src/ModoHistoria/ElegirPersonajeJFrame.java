@@ -70,10 +70,12 @@ public class ElegirPersonajeJFrame extends JFrame {
 		contentPane.add(btnNewButton);
 		
 		JButton btnNewButton_1 = new JButton("");
+		btnNewButton_1.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/DEE_JAY_borde_exterior_84x81.png")));
 		btnNewButton_1.setBounds(264, 316, 84, 81);
 		contentPane.add(btnNewButton_1);
 		
 		JButton btnNewButton_2 = new JButton("");
+		btnNewButton_2.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/RYU_borde_rojo_84x81.png")));
 		btnNewButton_2.setBounds(264, 413, 84, 81);
 		contentPane.add(btnNewButton_2);
 		
@@ -83,10 +85,12 @@ public class ElegirPersonajeJFrame extends JFrame {
 		contentPane.add(btnNewButton_3);
 		
 		JButton btnNewButton_4 = new JButton("");
+		btnNewButton_4.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/DHALSIM_borde_exterior_84x81.png")));
 		btnNewButton_4.setBounds(358, 316, 84, 81);
 		contentPane.add(btnNewButton_4);
 		
 		JButton btnNewButton_5 = new JButton("");
+		btnNewButton_5.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/SAGAT_borde_rojo_84x81.png")));
 		btnNewButton_5.setBounds(358, 413, 84, 81);
 		contentPane.add(btnNewButton_5);
 		
@@ -96,10 +100,12 @@ public class ElegirPersonajeJFrame extends JFrame {
 		contentPane.add(btnNewButton_6);
 		
 		JButton btnNewButton_7 = new JButton("");
+		btnNewButton_7.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/GUILE_borde_exterior_84x81.png")));
 		btnNewButton_7.setBounds(452, 316, 84, 81);
 		contentPane.add(btnNewButton_7);
 		
 		JButton btnNewButton_8 = new JButton("");
+		btnNewButton_8.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/T_HAWK_borde_rojo_84x81.png")));
 		btnNewButton_8.setBounds(452, 413, 84, 81);
 		contentPane.add(btnNewButton_8);
 		
@@ -109,22 +115,27 @@ public class ElegirPersonajeJFrame extends JFrame {
 		contentPane.add(btnNewButton_9);
 		
 		JButton btnNewButton_10 = new JButton("");
+		btnNewButton_10.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/HONDA_borde_exterior_84x81.png")));
 		btnNewButton_10.setBounds(546, 316, 84, 81);
 		contentPane.add(btnNewButton_10);
 		
 		JButton btnNewButton_11 = new JButton("");
+		btnNewButton_11.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/VEGA_borde_rojo_84x81.png")));
 		btnNewButton_11.setBounds(547, 413, 84, 81);
 		contentPane.add(btnNewButton_11);
 		
 		JButton btnNewButton_12 = new JButton("");
+		btnNewButton_12.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/CHUN_LI_borde_exterior_84x81.png")));
 		btnNewButton_12.setBounds(641, 222, 84, 81);
 		contentPane.add(btnNewButton_12);
 		
 		JButton btnNewButton_13 = new JButton("");
+		btnNewButton_13.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/KEN_fondo_morado_borde_rojo_84x81.png")));
 		btnNewButton_13.setBounds(640, 316, 84, 81);
 		contentPane.add(btnNewButton_13);
 		
 		JButton btnNewButton_14 = new JButton("");
+		btnNewButton_14.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/ZANGIEF_borde_rojo_84x81.png")));
 		btnNewButton_14.setBounds(641, 413, 84, 81);
 		contentPane.add(btnNewButton_14);
 		
