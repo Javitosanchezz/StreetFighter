@@ -64,80 +64,215 @@ public class ElegirPersonajeJFrame extends JFrame {
 		btn_atras.setBounds(405, 510, 193, 28);
 		contentPane.add(btn_atras);
 		
-		JButton btnNewButton = new JButton("");
-		btnNewButton.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/BALROG_boton_84x81.png")));
-		btnNewButton.setBounds(264, 222, 84, 81);
-		contentPane.add(btnNewButton);
+		JButton btn_balrog = new JButton("");
+		btn_balrog.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate1JFrame combate = new Combate1JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_balrog.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/BALROG_boton_84x81.png")));
+		btn_balrog.setBounds(264, 222, 84, 81);
+		contentPane.add(btn_balrog);
 		
-		JButton btnNewButton_1 = new JButton("");
-		btnNewButton_1.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/DEE_JAY_borde_exterior_84x81.png")));
-		btnNewButton_1.setBounds(264, 316, 84, 81);
-		contentPane.add(btnNewButton_1);
+		JButton btn_deejay = new JButton("");
+		btn_deejay.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate6JFrame combate = new Combate6JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_deejay.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/CAMMY_borde_exterior_84x81.png")));
+		btn_deejay.setBounds(264, 316, 84, 81);
+		contentPane.add(btn_deejay);
 		
-		JButton btnNewButton_2 = new JButton("");
-		btnNewButton_2.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/RYU_borde_rojo_84x81.png")));
-		btnNewButton_2.setBounds(264, 413, 84, 81);
-		contentPane.add(btnNewButton_2);
+		JButton btn_ryu = new JButton("");
+		btn_ryu.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate11JFrame combate = new Combate11JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_ryu.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/RYU_borde_rojo_84x81.png")));
+		btn_ryu.setBounds(264, 413, 84, 81);
+		contentPane.add(btn_ryu);
 		
-		JButton btnNewButton_3 = new JButton("");
-		btnNewButton_3.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/BISON_borde_exterior_84x81.png")));
-		btnNewButton_3.setBounds(358, 222, 84, 81);
-		contentPane.add(btnNewButton_3);
+		JButton btn_bison = new JButton("");
+		btn_bison.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate2JFrame combate = new Combate2JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_bison.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/CHUN_LI_borde_exterior_84x81.png")));
+		btn_bison.setBounds(358, 222, 84, 81);
+		contentPane.add(btn_bison);
 		
-		JButton btnNewButton_4 = new JButton("");
-		btnNewButton_4.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/DHALSIM_borde_exterior_84x81.png")));
-		btnNewButton_4.setBounds(358, 316, 84, 81);
-		contentPane.add(btnNewButton_4);
+		JButton btn_dhalsim = new JButton("");
+		btn_dhalsim.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate7JFrame combate = new Combate7JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_dhalsim.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/DHALSIM_borde_exterior_84x81.png")));
+		btn_dhalsim.setBounds(358, 316, 84, 81);
+		contentPane.add(btn_dhalsim);
 		
-		JButton btnNewButton_5 = new JButton("");
-		btnNewButton_5.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/SAGAT_borde_rojo_84x81.png")));
-		btnNewButton_5.setBounds(358, 413, 84, 81);
-		contentPane.add(btnNewButton_5);
+		JButton btn_sagat = new JButton("");
+		btn_sagat.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate12JFrame combate = new Combate12JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_sagat.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/SAGAT_borde_rojo_84x81.png")));
+		btn_sagat.setBounds(358, 413, 84, 81);
+		contentPane.add(btn_sagat);
 		
-		JButton btnNewButton_6 = new JButton("");
-		btnNewButton_6.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/BLANKA_borde_exterior_84x81.png")));
-		btnNewButton_6.setBounds(452, 222, 84, 81);
-		contentPane.add(btnNewButton_6);
+		JButton btn_blanka = new JButton("");
+		btn_blanka.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate3JFrame combate = new Combate3JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_blanka.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/BLANKA_borde_exterior_84x81.png")));
+		btn_blanka.setBounds(452, 222, 84, 81);
+		contentPane.add(btn_blanka);
 		
-		JButton btnNewButton_7 = new JButton("");
-		btnNewButton_7.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/GUILE_borde_exterior_84x81.png")));
-		btnNewButton_7.setBounds(452, 316, 84, 81);
-		contentPane.add(btnNewButton_7);
+		JButton btn_guile = new JButton("");
+		btn_guile.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate8JFrame combate = new Combate8JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_guile.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/GUILE_borde_exterior_84x81.png")));
+		btn_guile.setBounds(452, 316, 84, 81);
+		contentPane.add(btn_guile);
 		
-		JButton btnNewButton_8 = new JButton("");
-		btnNewButton_8.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/T_HAWK_borde_rojo_84x81.png")));
-		btnNewButton_8.setBounds(452, 413, 84, 81);
-		contentPane.add(btnNewButton_8);
+		JButton btn_thawk = new JButton("");
+		btn_thawk.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate13JFrame combate = new Combate13JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_thawk.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/T_HAWK_borde_rojo_84x81.png")));
+		btn_thawk.setBounds(452, 413, 84, 81);
+		contentPane.add(btn_thawk);
 		
-		JButton btnNewButton_9 = new JButton("");
-		btnNewButton_9.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/CAMMY_borde_exterior_84x81.png")));
-		btnNewButton_9.setBounds(547, 222, 84, 81);
-		contentPane.add(btnNewButton_9);
+		JButton btn_cammy = new JButton("");
+		btn_cammy.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate4JFrame combate = new Combate4JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_cammy.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/DEE_JAY_borde_exterior_84x81.png")));
+		btn_cammy.setBounds(547, 222, 84, 81);
+		contentPane.add(btn_cammy);
 		
-		JButton btnNewButton_10 = new JButton("");
-		btnNewButton_10.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/HONDA_borde_exterior_84x81.png")));
-		btnNewButton_10.setBounds(546, 316, 84, 81);
-		contentPane.add(btnNewButton_10);
+		JButton btn_honda = new JButton("");
+		btn_honda.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate9JFrame combate = new Combate9JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_honda.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/HONDA_borde_exterior_84x81.png")));
+		btn_honda.setBounds(546, 316, 84, 81);
+		contentPane.add(btn_honda);
 		
-		JButton btnNewButton_11 = new JButton("");
-		btnNewButton_11.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/VEGA_borde_rojo_84x81.png")));
-		btnNewButton_11.setBounds(547, 413, 84, 81);
-		contentPane.add(btnNewButton_11);
+		JButton btn_vega = new JButton("");
+		btn_vega.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate14JFrame combate = new Combate14JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_vega.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/VEGA_borde_rojo_84x81.png")));
+		btn_vega.setBounds(547, 413, 84, 81);
+		contentPane.add(btn_vega);
 		
-		JButton btnNewButton_12 = new JButton("");
-		btnNewButton_12.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/CHUN_LI_borde_exterior_84x81.png")));
-		btnNewButton_12.setBounds(641, 222, 84, 81);
-		contentPane.add(btnNewButton_12);
+		JButton btn_chunli = new JButton("");
+		btn_chunli.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate5JFrame combate = new Combate5JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_chunli.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/BISON_borde_exterior_84x81.png")));
+		btn_chunli.setBounds(641, 222, 84, 81);
+		contentPane.add(btn_chunli);
 		
-		JButton btnNewButton_13 = new JButton("");
-		btnNewButton_13.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/KEN_fondo_morado_borde_rojo_84x81.png")));
-		btnNewButton_13.setBounds(640, 316, 84, 81);
-		contentPane.add(btnNewButton_13);
+		JButton btn_ken = new JButton("");
+		btn_ken.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate10JFrame combate = new Combate10JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_ken.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/KEN_fondo_morado_borde_rojo_84x81.png")));
+		btn_ken.setBounds(640, 316, 84, 81);
+		contentPane.add(btn_ken);
 		
-		JButton btnNewButton_14 = new JButton("");
-		btnNewButton_14.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/ZANGIEF_borde_rojo_84x81.png")));
-		btnNewButton_14.setBounds(641, 413, 84, 81);
-		contentPane.add(btnNewButton_14);
+		JButton btn_zangief = new JButton("");
+		btn_zangief.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				
+				Combate15JFrame combate = new Combate15JFrame();
+				
+				dispose();
+				combate.setVisible(true);
+			}
+		});
+		btn_zangief.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/ZANGIEF_borde_rojo_84x81.png")));
+		btn_zangief.setBounds(641, 413, 84, 81);
+		contentPane.add(btn_zangief);
 		
 		JLabel lblNewLabel = new JLabel("");
 		lblNewLabel.setIcon(new ImageIcon(ElegirPersonajeJFrame.class.getResource("/Imagenes/ELEGIR_PERSONAJES.png")));
