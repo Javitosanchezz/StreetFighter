@@ -80,3 +80,42 @@
 - [ ] FASE 3: revisión final.
 
 - SIGUIENTE TAREA: Auditar el flujo del modo historia y documentarlo en este archivo.
+
+### Parte revisada: modo historia
+
+| Requisito | ¿Cumple? | Archivo/clase donde está | Qué falta |
+|---|---|---|---|
+| Al inicio solo se pueden elegir los 5 primeros personajes | No | `src/ModoHistoria/ElegirPersonajeJFrame.java` | Hay 15 botones activos y no existe ningún control de desbloqueo. |
+| Se muestra información del personaje elegido | No | `src/ModoHistoria/ElegirPersonajeJFrame.java` | Al pulsar un botón se abre directamente una ventana de combate; no se muestra información del personaje. |
+| Cinco rivales aleatorios sin repetir | No | `src/ModoHistoria/Combate1JFrame.java` a `Combate15JFrame.java` | No hay selección aleatoria, lista de rivales ni contador de combates. |
+| Sexto combate contra M.Bison claramente indicado | No | Clases de modo historia | No existe secuencia de seis combates ni indicación del combate final. |
+| Vida y cansancio vuelven a 100 entre combates | No | Clases de combate | No existen vida ni cansancio. |
+| Rival derrotado desbloqueado durante la partida | No | Clases de modo historia | No existe estado de desbloqueo. |
+| Derrota: aviso, vuelta atrás y reinicio del contador | No | Clases de modo historia | No hay resultado de combate, aviso ni contador que reiniciar. |
+| Tras una derrota se puede elegir un inicial o desbloqueado | No | `ElegirPersonajeJFrame.java` | Todos los botones aparecen disponibles y no se conserva el estado de la partida. |
+| Victoria final muestra el final de la historia | No | Clases de modo historia, `datos/personajes.txt` | No hay victoria final ni pantalla o texto de final de historia. |
+| Victoria final desbloquea al personaje para próximas partidas | No | Clases de modo historia | No hay persistencia ni estado de desbloqueo. |
+| Al salir se bloquean los desbloqueos temporales | No | Clases de modo historia | No existe estado temporal de partida ni limpieza al salir. |
+| Navegación atrás del modo historia | Parcial | `ElegirPersonajeJFrame.java`, `Combate*.java` | El botón vuelve a una pantalla, pero las ventanas de combate siempre vuelven a `ElegirPersonajeJFrame` y no gestionan una partida real. |
+
+### Observaciones de esta parte
+
+- `ModoHistoriaJFrame` existe, pero no contiene una selección ni un flujo propio; el menú principal abre directamente `ElegirPersonajeJFrame`.
+- La selección tiene variables de botón que no coinciden con sus imágenes o combates: por ejemplo, `btn_deejay` muestra CAMMY y abre `Combate6JFrame`, mientras `btn_cammy` muestra DEE JAY y abre `Combate4JFrame`; ocurre algo similar con `btn_bison` y `btn_chunli`.
+- Los nombres de los botones no son visibles porque se usa `new JButton("")`, por lo que la identificación depende de la imagen.
+- No se ha modificado código Java.
+
+## TAREAS DE AUDITORÍA
+
+- [x] Auditoría parcial: menú principal y personajes.
+- [x] Auditoría parcial: combate.
+- [x] Auditoría parcial: modo historia.
+- [ ] Auditoría: modo enfrentamiento.
+- [ ] Auditoría: descripción de personajes.
+- [ ] Auditoría: ayuda e información.
+- [ ] Auditoría: usabilidad, accesibilidad y extras.
+- [ ] Tabla final de requisitos.
+- [ ] FASE 2: implementación, solo después de confirmar la auditoría.
+- [ ] FASE 3: revisión final.
+
+- SIGUIENTE TAREA: Auditar el flujo del modo enfrentamiento y documentarlo en este archivo.
