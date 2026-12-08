@@ -8,7 +8,7 @@ import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
 import Clases.Personaje;
-import Enfrentamiento.EnfrentamientoJFrame;
+import Enfrentamiento.ElegirPersonajeEnfrentamientoJFrame;
 import InfoPersonajes.InfoPersonajesJFrame;
 import InformacionyAyuda.InformacionyAyudaJFrame;
 import ModoHistoria.ElegirPersonajeJFrame;
@@ -20,6 +20,8 @@ import java.awt.Font;
 import javax.swing.JLabel;
 import javax.swing.ImageIcon;
 import java.awt.event.ActionListener;
+import java.io.BufferedReader;
+import java.io.FileReader;
 import java.nio.file.Path;
 import java.awt.event.ActionEvent;
 
@@ -27,7 +29,7 @@ public class PantallaInicioJFrame extends JFrame {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
-	ArrayList<Personaje> personajes = new ArrayList<Personaje>();
+	public static ArrayList<Personaje> personajes = new ArrayList<Personaje>();
 
 	/**
 	 * Launch the application.
@@ -78,7 +80,7 @@ public class PantallaInicioJFrame extends JFrame {
 		btn_enfrentamiento.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				
-				EnfrentamientoJFrame enfrentamiento = new EnfrentamientoJFrame();
+				ElegirPersonajeEnfrentamientoJFrame enfrentamiento = new ElegirPersonajeEnfrentamientoJFrame();
 				
 				dispose();
 				enfrentamiento.setVisible(true);
@@ -131,9 +133,32 @@ public class PantallaInicioJFrame extends JFrame {
 		
 		Path path = Path.of("datos", "personajes.txt");
 		
+		try (FileReader filereader = new FileReader(path.toFile());
+				BufferedReader bufferedreader = new BufferedReader(filereader);){
+			
+			String linea;
+			
+			while((linea = bufferedreader.readLine()) != null) {
+				
+				String[] datos = linea.split("\\|", -1);
+				
+				Personaje personaje1 = new Personaje(datos[0], datos[1], Integer.parseInt(datos[2]), Double.parseDouble(datos[3]), Integer.parseInt(datos[4]), Integer.parseInt(datos[5]), Integer.parseInt(datos[6]), Integer.parseInt(datos[7]), datos[8]);
+				personajes.add(personaje1);
+				
+			}
+			
+			bufferedreader.close();
+			filereader.close();
 		
 		
 		
+		
+		
+	}catch(Exception ex) {
+		
+		System.out.println("HA HABIDO UN ERROR");
+		
+	}
 		
 	}
 }
