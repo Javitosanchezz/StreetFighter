@@ -8,11 +8,10 @@ import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
 import Clases.Personaje;
-import Enfrentamiento.ElegirPersonajeEnfrentamientoJFrame;
+import Enfrentamiento.SeleccionEnfrentamientoJFrame;
 import InfoPersonajes.InfoPersonajesJFrame;
 import InformacionyAyuda.InformacionyAyudaJFrame;
-import ModoHistoria.ElegirPersonajeJFrame;
-import ModoHistoria.ModoHistoriaJFrame;
+import ModoHistoria.SeleccionHistoriaJFrame;
 
 import java.awt.FlowLayout;
 import javax.swing.JButton;
@@ -21,7 +20,9 @@ import javax.swing.JLabel;
 import javax.swing.ImageIcon;
 import java.awt.event.ActionListener;
 import java.io.BufferedReader;
-import java.io.FileReader;
+import java.io.FileInputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 import java.awt.event.ActionEvent;
 
@@ -31,9 +32,6 @@ public class PantallaInicioJFrame extends JFrame {
 	private JPanel contentPane;
 	public static ArrayList<Personaje> personajes = new ArrayList<Personaje>();
 
-	/**
-	 * Launch the application.
-	 */
 	public static void main(String[] args) {
 		EventQueue.invokeLater(new Runnable() {
 			public void run() {
@@ -50,9 +48,6 @@ public class PantallaInicioJFrame extends JFrame {
 		});
 	}
 
-	/**
-	 * Create the frame.
-	 */
 	public PantallaInicioJFrame() {
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setBounds(100, 100, 1036, 585);
@@ -65,13 +60,15 @@ public class PantallaInicioJFrame extends JFrame {
 		btn_historia.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				
-				ElegirPersonajeJFrame elegir = new ElegirPersonajeJFrame();
+				SeleccionHistoriaJFrame elegir = new SeleccionHistoriaJFrame();
 				
 				dispose();
 				elegir.setVisible(true);
 			}
 		});
 		btn_historia.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/HISTORIA.png")));
+		btn_historia.setToolTipText("Abrir modo historia");
+		btn_historia.getAccessibleContext().setAccessibleName("Modo Historia");
 		btn_historia.setFont(new Font("Tahoma", Font.BOLD, 18));
 		btn_historia.setBounds(62, 206, 298, 70);
 		contentPane.add(btn_historia);
@@ -80,13 +77,15 @@ public class PantallaInicioJFrame extends JFrame {
 		btn_enfrentamiento.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				
-				ElegirPersonajeEnfrentamientoJFrame enfrentamiento = new ElegirPersonajeEnfrentamientoJFrame();
+				SeleccionEnfrentamientoJFrame enfrentamiento = new SeleccionEnfrentamientoJFrame();
 				
 				dispose();
 				enfrentamiento.setVisible(true);
 			}
 		});
 		btn_enfrentamiento.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/ENFRENTAMIENTO.png")));
+		btn_enfrentamiento.setToolTipText("Abrir modo enfrentamiento");
+		btn_enfrentamiento.getAccessibleContext().setAccessibleName("Enfrentamiento");
 		btn_enfrentamiento.setFont(new Font("Tahoma", Font.BOLD, 18));
 		btn_enfrentamiento.setBounds(62, 286, 298, 70);
 		contentPane.add(btn_enfrentamiento);
@@ -102,12 +101,16 @@ public class PantallaInicioJFrame extends JFrame {
 			}
 		});
 		btn_descripcion.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/PERSONAJES.png")));
+		btn_descripcion.setToolTipText("Ver descripción de personajes");
+		btn_descripcion.getAccessibleContext().setAccessibleName("Descripción de personajes");
 		btn_descripcion.setFont(new Font("Tahoma", Font.BOLD, 16));
 		btn_descripcion.setBounds(62, 366, 298, 70);
 		contentPane.add(btn_descripcion);
 		
 		JButton btn_informacion = new JButton("");
 		btn_informacion.setIcon(new ImageIcon(PantallaInicioJFrame.class.getResource("/Imagenes/AYUDA.png")));
+		btn_informacion.setToolTipText("Abrir información y ayuda");
+		btn_informacion.getAccessibleContext().setAccessibleName("Información y Ayuda");
 		btn_informacion.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				
@@ -132,8 +135,9 @@ public class PantallaInicioJFrame extends JFrame {
 	public static void cargarpersonajes() {
 		
 		Path path = Path.of("datos", "personajes.txt");
+		personajes.clear();
 		
-		try (FileReader filereader = new FileReader(path.toFile());
+		try (InputStreamReader filereader = new InputStreamReader(new FileInputStream(path.toFile()), StandardCharsets.UTF_8);
 				BufferedReader bufferedreader = new BufferedReader(filereader);){
 			
 			String linea;

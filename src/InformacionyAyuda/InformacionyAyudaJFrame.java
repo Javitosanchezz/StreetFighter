@@ -22,9 +22,6 @@ public class InformacionyAyudaJFrame extends JFrame {
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
 
-	/**
-	 * Launch the application.
-	 */
 	public static void main(String[] args) {
 		EventQueue.invokeLater(new Runnable() {
 			public void run() {
@@ -38,9 +35,6 @@ public class InformacionyAyudaJFrame extends JFrame {
 		});
 	}
 
-	/**
-	 * Create the frame.
-	 */
 	public InformacionyAyudaJFrame() {
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setBounds(100, 100, 1036, 585);
@@ -80,6 +74,15 @@ public class InformacionyAyudaJFrame extends JFrame {
 		    + "<b>ATACAR:</b> Realiza un golpe al rival utilizando tu atributo de potencia. Consumirás energía al atacar.<br>"
 		    + "<b>DEFENDER:</b> Intenta bloquear o esquivar el ataque del contrario utilizando tu velocidad.<br>"
 		    + "<b>DESCANSAR:</b> Recupera energía utilizando tu atributo físico, pero quedarás expuesto a los ataques del rival."
+		
+		    + "<h3 style='color:#FFA500; margin:5px;'>5. REGLAS DEL COMBATE</h3>"
+		    + "Los dos luchadores empiezan con 100 de vida y 100 de cansancio.<br>"
+		    + "El valor de cada acción se calcula aleatoriamente entre el 50% y el 100% del atributo correspondiente.<br>"
+		    + "Si atacas, gastas el valor obtenido de tu cansancio y haces ese daño al rival si está descansando.<br>"
+		    + "Si el rival se defiende, el daño es la diferencia entre ataque y defensa; si el ataque no supera la defensa, no hay daño.<br>"
+		    + "Defender gasta la mitad de la velocidad, redondeando hacia arriba. Descansar recupera cansancio hasta 100.<br>"
+		    + "Si no tienes cansancio suficiente para atacar o defender, pierdes ese turno. La CPU elige su acción automáticamente.<br>"
+		    + "Si los dos luchadores mueren en el mismo turno, gana quien haya hecho más daño en ese turno; si empatan, gana el jugador."
 		
 		    + "<h3 style='color:#FFA500; margin:5px;'>4. ATRIBUTOS DE LOS PERSONAJES</h3>"
 		
